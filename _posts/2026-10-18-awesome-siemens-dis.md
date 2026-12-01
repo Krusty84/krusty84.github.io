@@ -1,6 +1,6 @@
 ---
 title: "Awesome Siemens Digital Industries Software"
-date: 2026-10-18 12:00:00 +0300
+date: 2026-10-18 20:22:58 +0300
 tags: [siemens, teamcenter, nx, polarion, mendix, plm, awesome-list]
 repo: "https://github.com/Krusty84/awesome-siemens-dis"
 status: "wip"
