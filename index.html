@@ -68,6 +68,9 @@ layout: homepage
 
 <div id="content-area">
   <div id="posts-view">
+    <div class="memorial-note">
+      <p>All of my work completed before December 4, 2026, is dedicated to the memory of my son Pavel, who passed away far too soon.</p>
+    </div>
     <div id="posts-container"></div>
     <div id="pagination" style="text-align: center; margin: 40px 0"></div>
   </div>
@@ -100,6 +103,9 @@ layout: homepage
       postsView = document.createElement('div');
       postsView.id = 'posts-view';
       postsView.innerHTML = `
+        <div class="memorial-note">
+          <p>All of my work completed before December 4, 2026, is dedicated to the memory of my son Pavel, who passed away far too soon.</p>
+        </div>
         <div id="posts-container"></div>
         <div id="pagination" style="text-align: center; margin: 40px 0;"></div>
       `;
@@ -294,6 +300,16 @@ layout: homepage
 </script>
 
 <style>
+  .memorial-note {
+    border-bottom: 1px solid #c00;
+    color: #000;
+    margin-bottom: 3rem;
+    padding-bottom: 20px;
+  }
+  .memorial-note p {
+    color: inherit;
+    margin: 0;
+  }
   .post-item {
     margin-bottom: 3rem;
     padding-bottom: 2rem;
@@ -459,6 +475,9 @@ layout: homepage
   }
 
   @media (prefers-color-scheme: dark) {
+    .memorial-note {
+      color: #dadbdf;
+    }
     .post-item {
       border-color: #444;
       color: #dadbdf;
