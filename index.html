@@ -301,10 +301,16 @@ layout: homepage
 
 <style>
   .memorial-note {
+    background-color: #fff;
     border-bottom: 1px solid #c00;
+    box-shadow: 0 -4em 0 #fff;
     color: #000;
+    font-weight: bold;
     margin-bottom: 3rem;
     padding-bottom: 20px;
+    position: sticky;
+    top: 4em;
+    z-index: 1;
   }
   .memorial-note p {
     color: inherit;
@@ -476,6 +482,8 @@ layout: homepage
 
   @media (prefers-color-scheme: dark) {
     .memorial-note {
+      background-color: #20212b;
+      box-shadow: 0 -4em 0 #20212b;
       color: #dadbdf;
     }
     .post-item {
@@ -527,6 +535,15 @@ layout: homepage
     .tag-cloud-toggle:hover,
     .tag-cloud-toggle[aria-expanded="true"] {
       background: #444;
+    }
+  }
+
+  @media screen and (max-width: 960px) {
+    body:has(.memorial-note) {
+      overflow: visible;
+    }
+    .memorial-note {
+      top: 0;
     }
   }
 
